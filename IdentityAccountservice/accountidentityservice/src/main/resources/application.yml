@@ -46,8 +46,7 @@ app:
 
 aws:
   region: ap-south-1
-  access-key: AKIA4I5PNAZMUE2IT7WJ
-  secret-key: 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
+
 
 management:
   endpoints:
